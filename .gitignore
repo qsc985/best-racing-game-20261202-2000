@@ -1,0 +1,10 @@
+# The downloaded competition kit (rules, CLI, starter) is local tooling, not part of the entry.
+best-racing-game-20261202-2000-kit/
+# Local dossier-build outputs.
+out/
+out2/
+# Submission bundle artifacts (the parent agent builds these outside the repo).
+bundle.tar.gz
+*.tar.gz
+node_modules/
+.DS_Store
